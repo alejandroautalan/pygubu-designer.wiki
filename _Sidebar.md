@@ -1,7 +1,3 @@
-# Welcome to the pygubu-designer wiki!
-
-***
-
 # User Guide:
 * System Requirements
 * Installation
