@@ -1,6 +1,6 @@
 Welcome to the pygubu-designer wiki!
 
-Navigate the wiki by clicking on the Table of Contents (TOC) to the right. 
+Navigate by clicking on the Table of Contents (TOC) to the right. 
 * New users should consume most pages in the TOC from top to bottom and skip irrelevant examples.
 * Experience users, revisit anytime and go directly to the pages you need.
 * We welcome contributors to this open-source project; there is a special section at the bottom of the TOC for you.
