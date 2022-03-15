@@ -1,1 +1,0 @@
-Please refer to the [ReadMe](https://github.com/alejandroautalan/pygubu-designer#readme).
