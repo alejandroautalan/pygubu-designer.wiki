@@ -1,6 +1,9 @@
 # Overview
 The traditional way to check that your development environment is functioning is to make a "Hello, World!" application. 
 
+# Key Concepts
+* basic functionality
+
 # Design Steps
 1. [Launch](https://github.com/alejandroautalan/pygubu-designer/wiki/Launch) the designer or if already running use 'File' to start a 'New' project.
 1. Click the 'Design' tab.
