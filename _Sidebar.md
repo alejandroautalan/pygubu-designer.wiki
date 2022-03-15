@@ -11,7 +11,7 @@
 > * Imperial-Metric Converter
 > * [Calculator](https://github.com/alejandroautalan/pygubu-designer/wiki/Calculator-Example)
 > * [To-Do Manager](https://github.com/alejandroautalan/pygubu-designer/wiki/To-Do-Manager-Example)
-> * Blur Image
+> * [Blur Image](https://github.com/alejandroautalan/pygubu-designer/wiki/Blur-Image-Example)
 * Completed Examples
 * Design-Code Iteration
 * Design Reuse
