@@ -5,4 +5,4 @@ Navigate the wiki by clicking on the Table of Contents (TOC) to the right.
 * Experience users, revisit anytime and go directly to the pages you need.
 * We welcome contributors to this open-source project; there is a special section at the bottom of the TOC for you.
 
-A professional writer would put something entertaining and motivational here, but I'm just a volunteer; let's muddle along together.
+A professional writer would put something entertaining and motivational here, but I'm just a volunteer; let's muddle along.
