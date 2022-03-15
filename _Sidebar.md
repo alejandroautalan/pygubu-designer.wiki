@@ -9,7 +9,7 @@
 * Step-by-Step Examples:
 > * [Hello, World!](https://github.com/alejandroautalan/pygubu-designer/wiki/Hello,-World!---Example)
 > * Imperial-Metric Converter
-> * Calculator
+> * [Calculator](https://github.com/alejandroautalan/pygubu-designer/wiki/Calculator-Example)
 > * [To-Do Manager](https://github.com/alejandroautalan/pygubu-designer/wiki/To-Do-Manager-Example)
 > * Blur Image
 * Completed Examples
