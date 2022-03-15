@@ -8,10 +8,11 @@
 > * Menus & Title
 * Step-by-Step Examples:
 > * [Hello, World!](https://github.com/alejandroautalan/pygubu-designer/wiki/Hello,-World!---Example)
-> * Imperial-Metric Converter
+> * [Imperial-Metric Converter](https://github.com/alejandroautalan/pygubu-designer/wiki/Imperial-Metric-Converter-Example)
 > * [Calculator](https://github.com/alejandroautalan/pygubu-designer/wiki/Calculator-Example)
 > * [To-Do Manager](https://github.com/alejandroautalan/pygubu-designer/wiki/To-Do-Manager-Example)
 > * [Blur Image](https://github.com/alejandroautalan/pygubu-designer/wiki/Blur-Image-Example)
+> * [Text Editor]()
 * Completed Examples
 * Design-Code Iteration
 * Design Reuse
