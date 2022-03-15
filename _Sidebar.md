@@ -1,7 +1,10 @@
 # User Guide:
 [Requirements](https://github.com/alejandroautalan/pygubu-designer/wiki/Requirements)
+
 [Installation](https://github.com/alejandroautalan/pygubu-designer/wiki/Installation)
+
 [Launch](https://github.com/alejandroautalan/pygubu-designer/wiki/Launch)
+
 Overview:
 > * [Design Screen](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Screen)
 > * [Code Generator Screen](https://github.com/alejandroautalan/pygubu-designer/wiki/Code-Generator-Screen)
