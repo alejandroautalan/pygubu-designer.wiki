@@ -1,5 +1,5 @@
 # User Guide:
-* System Requirements
+* [Requirements](https://github.com/alejandroautalan/pygubu-designer/wiki/Requirements)
 * Installation
 * Launch
 * Overview:
