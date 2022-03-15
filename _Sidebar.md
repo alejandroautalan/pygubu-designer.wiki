@@ -4,7 +4,7 @@
 * [Launch](https://github.com/alejandroautalan/pygubu-designer/wiki/Launch)
 * Overview:
 > * [Design Screen](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Screen)
-> * Generator Screen
+> * Code Generator Screen
 > * Menus & Title
 * Step-by-Step Examples:
 > * Hello, World!
