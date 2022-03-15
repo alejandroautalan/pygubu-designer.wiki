@@ -1,11 +1,11 @@
-Prerequisite skills:
+# Prerequisite Skills
 * Graphical User Interface (GUI) design (or have an app to mimic or have mockups from a designer)
 * Python Programming (or be on a team with a programmer)
 * File Management
 * Use of the command-line, terminal, or shell.
 * Program Installation (or have someone to do it for you)
 
-Desktop or laptop computer:
+# Desktop or Laptop Computer
 * with the Windows, macOS or Linux operating system
 * a Monitor
 * a Keyboard
