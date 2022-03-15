@@ -3,7 +3,7 @@
 * [Installation](https://github.com/alejandroautalan/pygubu-designer/wiki/Installation)
 * [Launch](https://github.com/alejandroautalan/pygubu-designer/wiki/Launch)
 * Overview:
-> * Design Screen
+> * [Design Screen](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Screen)
 > * Generator Screen
 > * Menus & Title
 * Step-by-Step Examples:
