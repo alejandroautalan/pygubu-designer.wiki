@@ -11,5 +11,5 @@ Many times, your designer and programmer will team up and repeat the following:
 1. choose the next aspect of the requirements to work on
 1. use pygubu-designer to modify the GUI's design; start by loading your *.ui file
 1. use pygubu-designer to generate fresh boilerplate code; save your *.ui file and your generated *.py code
-1. reconnect your custom code to the boilerplate **(How? Add instructions for this.)**
+1. reconnect your existing custom code to the new boilerplate **(How? Add instructions for this.)**
 1. modify and add to your custom code
