@@ -21,7 +21,7 @@
 * FAQ
 * Getting Help
 * Reporting Problems
-* Suggesting Ideas
+* [Suggesting Improvements](https://github.com/alejandroautalan/pygubu-designer/wiki/Suggesting-Improvements)
 
 ***
 
