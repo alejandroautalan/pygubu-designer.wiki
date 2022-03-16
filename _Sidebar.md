@@ -17,7 +17,7 @@
 * Design-Code Iteration
 * Design Reuse
 * Unit Testing
-* Known Issues
+* [Known Issues](https://github.com/alejandroautalan/pygubu-designer/wiki/Known-Issues)
 * Learning Tk & Tkinter
 * FAQ
 * Getting Help
