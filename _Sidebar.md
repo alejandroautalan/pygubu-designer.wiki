@@ -13,7 +13,7 @@
 > * [To-Do Manager](https://github.com/alejandroautalan/pygubu-designer/wiki/To-Do-Manager-Example)
 > * [Blur Image](https://github.com/alejandroautalan/pygubu-designer/wiki/Blur-Image-Example)
 > * [Text Editor](https://github.com/alejandroautalan/pygubu-designer/wiki/Text-Editor-Example)
-* Completed Examples
+* [Completed Examples](https://github.com/alejandroautalan/pygubu-designer/wiki/Completed-Examples)
 * Design-Code Iteration
 * Design Reuse
 * Unit Testing
