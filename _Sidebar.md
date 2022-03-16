@@ -28,7 +28,7 @@
 # Contributor Guide:
 * Code of Conduct
 * Forking & Pull Request
-* Programing Code
+* [Programing](https://github.com/alejandroautalan/pygubu-designer/wiki/Programing-Code)
 * Language Translations
 * Making Examples
 * Doing Documentation
