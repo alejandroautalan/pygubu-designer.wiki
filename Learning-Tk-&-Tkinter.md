@@ -1,4 +1,4 @@
-The designer and code generated save you the bother of learning everything about Tk & Tkinter. To succeed, you will still need to know something. When you hit a wall, seek knowledge here:
+The designer and code generator save you the bother of learning everything about Tk & Tkinter. To succeed, you will still need to know something. When you hit a wall, seek knowledge here:
 * [TkDocs](http://www.tkdocs.com)
 * [Graphical User Interfaces with Tk](https://docs.python.org/3/library/tk.html)
 * [Tkinter 8.5 reference: a GUI for Python](https://tkdocs.com/shipman)
