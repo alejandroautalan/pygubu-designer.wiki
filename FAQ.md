@@ -4,6 +4,12 @@
 
 ***
 
+**Q.** I found mention of TkApplication on the Internet; what is it, and where has it gone?
+
+**A.** It has been replaced with Tk.Toplevel.
+
+***
+
 **Q.** Why is there not one comprehensive demo with all features: buttons, menus, variables etc., so one can use it as a skeleton app and only comment out inactive code parts?
 
 **A.** A comprehensive demo would be a welcome contribution to this open-source project.
