@@ -1,10 +1,4 @@
-# Steps
-
-1. If you plan to make significant changes, create a new [Issues](https://github.com/alejandroautalan/pygubu-designer/issues) or comment on a current issue. State your intentions and let the owner of this repo have an opportunity to comment.
-
-2. Clone the repository in your GitHub account.
-
-3. Prepare the environment on your computer.
+# Preparation
 
 ```bash
 # Open a **GitBash** console:
@@ -37,5 +31,3 @@ pip install -e ./
 # Run designer
 python -m pygubudesigner
 ```
-
-4. Do Pull Request with git and in your comment include a reference to any relevant [Issues](https://github.com/alejandroautalan/pygubu-designer/issues).
