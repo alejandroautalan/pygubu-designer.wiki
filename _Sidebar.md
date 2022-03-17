@@ -27,7 +27,7 @@
 
 # Contributor Guide:
 * Code of Conduct
-# [Recommendations]()
+# [Recommendations](https://github.com/alejandroautalan/pygubu-designer/wiki/Recommendations)
 * Forking & Pull Request
 * [Programing](https://github.com/alejandroautalan/pygubu-designer/wiki/Programing-Code)
 * [Language Translation](https://github.com/alejandroautalan/pygubu-designer/wiki/Language-Translation)
