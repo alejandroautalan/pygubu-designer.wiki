@@ -1,0 +1,1 @@
+1. If you plan to make significant changes, create a new [Issues](https://github.com/alejandroautalan/pygubu-designer/issues) or comment on a current issue. State your intentions and let the owner of this repo have an opportunity to comment.
