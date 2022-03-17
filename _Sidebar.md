@@ -1,6 +1,6 @@
 # User Guide:
 * [Requirements](https://github.com/alejandroautalan/pygubu-designer/wiki/Requirements)
-* [Installation](https://github.com/alejandroautalan/pygubu-designer/wiki/Installation)
+* [Installation](https://github.com/alejandroautalan/pygubu-designer/wiki/Installation-&-Related)
 * [Launch](https://github.com/alejandroautalan/pygubu-designer/wiki/Launch)
 * Screens:
 > * [Design](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Screen)
