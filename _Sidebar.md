@@ -27,9 +27,10 @@
 > * [Design Reuse](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Reuse)
 * [Known Issues](https://github.com/alejandroautalan/pygubu-designer/wiki/Known-Issues)
 * [FAQ](https://github.com/alejandroautalan/pygubu-designer/wiki/FAQ)
-* [Getting Help](https://github.com/alejandroautalan/pygubu-designer/wiki/Getting-Help-&-Reporting-Problems)
-* [Reporting Problems](https://github.com/alejandroautalan/pygubu-designer/wiki/Getting-Help-&-Reporting-Problems)
-* [Suggesting Improvements](https://github.com/alejandroautalan/pygubu-designer/wiki/Suggesting-Improvements)
+* Communicating:
+> * [Getting Help](https://github.com/alejandroautalan/pygubu-designer/wiki/Getting-Help-&-Reporting-Problems)
+> * [Reporting Problems](https://github.com/alejandroautalan/pygubu-designer/wiki/Getting-Help-&-Reporting-Problems)
+> * [Suggesting Improvements](https://github.com/alejandroautalan/pygubu-designer/wiki/Suggesting-Improvements)
 
 ***
 
