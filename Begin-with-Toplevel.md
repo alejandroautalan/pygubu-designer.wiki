@@ -3,6 +3,6 @@
 * Tinker does not have a ttk variant of Toplevel; the designer will always give you a tk.Toplevel widget.
 * Most designers will always want their Toplevel widgets in the root position of the Object/Widget Tree.
 * When you have several Toplevel widgets, use the drop-down on the code generation screen to specify which loads first when your application launches in the code generation screen.
-* The initial windows size is controlled by the geometry property of the first loaded Toplevel widget; this works best when you put a Frame immediately below Toplevel and then put the details of your page below the Frame. When changing the sticky property of Frames, don't forget to specify which columns and rows will be resizable using their weight property of them.
+* The initial windows size and its other properties are controlled by the first loaded Toplevel widget; see its General Properties and the Custom section at the bottom.
 
 On the internet, you may find old references to TkApplication; it is deprecated; use Toplevel instead.
