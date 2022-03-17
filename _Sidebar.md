@@ -28,7 +28,7 @@
 ***
 
 # Contributor Guide:
-* Code of Conduct
+* [Code of Conduct](https://github.com/alejandroautalan/pygubu-designer/wiki/Code-of-Conduct)
 * [Recommendations](https://github.com/alejandroautalan/pygubu-designer/wiki/Recommendations)
 * [Development Environment](https://github.com/alejandroautalan/pygubu-designer/wiki/Development-Environment)
 * [Language Translation](https://github.com/alejandroautalan/pygubu-designer/wiki/Language-Translation)
