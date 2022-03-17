@@ -16,6 +16,7 @@
 * [Completed Examples](https://github.com/alejandroautalan/pygubu-designer/wiki/Completed-Examples)
 * Tips
 > * [Learning Tk & Tkinter](https://github.com/alejandroautalan/pygubu-designer/wiki/Learning-Tk-&-Tkinter)
+> * [Menus](https://github.com/alejandroautalan/pygubu-designer/wiki/Menus)
 > * [Design-Code Iteration](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Code-Iteration)
 > * Design Reuse
 * [Known Issues](https://github.com/alejandroautalan/pygubu-designer/wiki/Known-Issues)
