@@ -20,6 +20,7 @@
 > * [Menus](https://github.com/alejandroautalan/pygubu-designer/wiki/Menus)
 > * [Variable Property](https://github.com/alejandroautalan/pygubu-designer/wiki/Variable-Property)
 > * [Image Property](https://github.com/alejandroautalan/pygubu-designer/wiki/Image-Property)
+> * [Command Property](https://github.com/alejandroautalan/pygubu-designer/wiki/Command-Property)
 > * [Design-Code Iteration](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Code-Iteration)
 > * Design Reuse
 * [Known Issues](https://github.com/alejandroautalan/pygubu-designer/wiki/Known-Issues)
