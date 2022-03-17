@@ -30,5 +30,5 @@
 * [Recommendations](https://github.com/alejandroautalan/pygubu-designer/wiki/Recommendations)
 * [Development Environment](https://github.com/alejandroautalan/pygubu-designer/wiki/Development-Environment)
 * [Language Translation](https://github.com/alejandroautalan/pygubu-designer/wiki/Language-Translation)
-* Making Examples
+* [Making Examples](https://github.com/alejandroautalan/pygubu-designer/wiki/Making-Examples)
 * [Doing Documentation](https://github.com/alejandroautalan/pygubu-designer/wiki/Doing-Documentation)
