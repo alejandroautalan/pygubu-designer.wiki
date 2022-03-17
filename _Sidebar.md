@@ -15,10 +15,10 @@
 > * [Text Editor](https://github.com/alejandroautalan/pygubu-designer/wiki/Text-Editor-Example)
 * [Completed Examples](https://github.com/alejandroautalan/pygubu-designer/wiki/Completed-Examples)
 * Tips
+> * [Learning Tk & Tkinter](https://github.com/alejandroautalan/pygubu-designer/wiki/Learning-Tk-&-Tkinter)
 > * [Design-Code Iteration](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Code-Iteration)
 > * Design Reuse
 * [Known Issues](https://github.com/alejandroautalan/pygubu-designer/wiki/Known-Issues)
-* [Learning Tk & Tkinter](https://github.com/alejandroautalan/pygubu-designer/wiki/Learning-Tk-&-Tkinter)
 * [FAQ](https://github.com/alejandroautalan/pygubu-designer/wiki/FAQ)
 * [Getting Help](https://github.com/alejandroautalan/pygubu-designer/wiki/Getting-Help-&-Reporting-Problems)
 * [Reporting Problems](https://github.com/alejandroautalan/pygubu-designer/wiki/Getting-Help-&-Reporting-Problems)
