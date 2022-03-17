@@ -16,7 +16,7 @@
 * [Completed Examples](https://github.com/alejandroautalan/pygubu-designer/wiki/Completed-Examples)
 * Tips
 > * [Learning Tk & Tkinter](https://github.com/alejandroautalan/pygubu-designer/wiki/Learning-Tk-&-Tkinter)
-> * [Begin With Toplevel](https://github.com/alejandroautalan/pygubu-designer/wiki/Begin-with-Toplevel)
+> * [Begin with Toplevel](https://github.com/alejandroautalan/pygubu-designer/wiki/Begin-with-Toplevel)
 > * [Menus](https://github.com/alejandroautalan/pygubu-designer/wiki/Menus)
 > * [Variable Property](https://github.com/alejandroautalan/pygubu-designer/wiki/Variable-Property)
 > * [Image Property](https://github.com/alejandroautalan/pygubu-designer/wiki/Image-Property)
