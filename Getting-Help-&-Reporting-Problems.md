@@ -1,6 +1,6 @@
 We are happy to help you succeed with pygubu-designer.
 
-First, please ensure you use the latest version; upgrade instructions are [here](https://github.com/alejandroautalan/pygubu-designer/wiki/Installation).
+First, please ensure you use the latest version; upgrade instructions are [here](https://github.com/alejandroautalan/pygubu-designer/wiki/Installation-&-Related).
 
 Tips:
 * Be friendly and kind.
