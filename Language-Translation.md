@@ -1,13 +1,13 @@
 # Translating pygubu-designer to your language
 
-First of all, prepare a development environment in your computer following the instructions [[here|DevHowto]].
+First of all, prepare a development environment in your computer following the instructions [[here|Development-Environment]].
 
 Download and install [[poedit|https://poedit.net]]. This app will help you to translate the strings and generate the required files.
 
 Determine your language and region tags. For example, for Spanish/Argentina the tags are: "es" and "AR".
 With this info, create a new folder in pygubudesigner/locale directory:
 
-    mkdir -r pygubudesigner/locale/es_AR/LC_MESSAGES
+    mkdir -p pygubudesigner/locale/es_AR/LC_MESSAGES
 
 Open poedit. Navigate to "File > New from POT". Select the file pygubudesigner/locale/pygubu.pot as the template.
 Poedit will ask for the target language, in this example Spanish/Argentina.
