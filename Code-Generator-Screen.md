@@ -4,7 +4,7 @@ A code generator interface example:
 *macOS Catalina screen-shot of pygubu-designer v0.24*
 
 ## Object Tree
-Ignore this; it is no longer needed here.
+Ignore this; it is no longer needed here and will be removed.
 
 ## Code
 Clicking this tab opens this screen.
@@ -26,7 +26,7 @@ Pros,
 * No dependency on the pygubu runtime and a *.ui design file.
 
 ### Custom Widget
-**Documentation is needed here.**
+Ignore this; it is no longer needed and will be removed.
 
 ## Options
 ### Main widget
