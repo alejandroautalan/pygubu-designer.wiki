@@ -22,6 +22,7 @@
 > * [Variable Property](https://github.com/alejandroautalan/pygubu-designer/wiki/Variable-Property)
 > * [Image Property](https://github.com/alejandroautalan/pygubu-designer/wiki/Image-Property)
 > * [Command Property](https://github.com/alejandroautalan/pygubu-designer/wiki/Command-Property)
+> * [Path Chooser Input](https://github.com/alejandroautalan/pygubu-designer/wiki/Path-Chooser-Input)
 > * [Delete Window Event](https://github.com/alejandroautalan/pygubu-designer/wiki/Delete-Window-Event)
 > * [Design-Code Iteration](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Code-Iteration)
 > * [Design Reuse](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Reuse)
