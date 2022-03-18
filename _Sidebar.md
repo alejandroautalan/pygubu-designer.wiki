@@ -5,7 +5,6 @@
 * Screens:
 > * [Design](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Screen)
 > * [Code](https://github.com/alejandroautalan/pygubu-designer/wiki/Code-Generator-Screen)
-> * Menus & Title
 * Step-by-Step Examples:
 > * [Hello, World!](https://github.com/alejandroautalan/pygubu-designer/wiki/Hello,-World!---Example)
 > * [Imperial-Metric Converter](https://github.com/alejandroautalan/pygubu-designer/wiki/Imperial-Metric-Converter-Example)
