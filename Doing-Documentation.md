@@ -1,6 +1,7 @@
 # All
 * Use the American dialect of English.
 * Maintain consistency, pattern new sections after existing ones.
+* This wiki is not perfect from a teaching perspective; the wording is sometimes unhelpful for beginners - help remedy.
 
 # [ReadMe](https://github.com/alejandroautalan/pygubu-designer#readme)
 * Its purpose is to provide a promotional flyer and getting-started guide.
