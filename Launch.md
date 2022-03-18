@@ -1,4 +1,4 @@
-At the command-line, terminal or shell, run the following command.
+At the command-line, terminal or shell, run the following command. The program will appear in your operating system's GUI in a moment or two.
 
 # Windows
 
@@ -11,7 +11,5 @@ Substitute 'C:\Python3' with your Python installation directory.
 
 `pygubu-designer`
 
-
-The program will appear in your operating systems' GUI in a moment or two.
 
 
