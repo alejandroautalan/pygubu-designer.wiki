@@ -1,6 +1,6 @@
-Suppose we have a custom widget and we want to incorporate it into
+Suppose we have a custom widget, and we want to incorporate it into
 pygubu-designer. Our widget is called TimeWidget and lives in the
-timewidget.py module. This in turn is part of our application called
+timewidget.py module. -- This, in turn, is part of our application called
 customapp, and its main module is testapp.py.
 
 The directory structure is as follows:
@@ -11,21 +11,21 @@ customapp/
   testapp.py
 ```
 
-In the first instance, we will make pygubu-designer recognize our widget
-so it can be used to create interfaces, regardless of the
+In the first instance, we will make pygubu-designer to recognize our widget
+so that it can be used to create interfaces, regardless of the
 specific options of the widget.
 
 The code for TimeWidget can be seen [here](examples/customapp/timewidget.py).
 It is a class that derives from ttk.Frame
 and allows you to enter hours, minutes and seconds.
-Where possible, we respect how widgets are created in tkinter
+We respect how widgets are created in tkinter
 using the methods **configure** and **cget** to define and access
-their own widget options. This will help to not write much code when adding
-a widget to pygubu-designer.
+their widget options; this will help not write much code when adding
+a widget pygubu-designer.
 
 Next, we create a module that will be responsible for registering our
 widget in pygubu and pygubu-designer.
-The name of this module must be somehow unique to not collide
+The name of this module must be somehow unique not to collide
 with standard widgets and those who come incorporated with pygubu.
 
 The name chosen in this case is **customappwidgets.py**.
@@ -36,7 +36,7 @@ customapp /
   testapp.py
   customappwidgets.py
 ```
-This module can be used to register more than one custom widget that we
+It, the module, can be used to register more than one custom widget that we
 have in our application.
 
 The module code is as follows:
@@ -59,12 +59,11 @@ Inside the module, we define the class that will build our widget when
 pygubu requires.
 First, we import two objects: BuilderObject and register_widget.
 
-**BuilderObject** is the basis of all builders widget class and allows to describe
-the characteristics of our widget (If it is a container, whether to accept
-children, etc). In this case, we only define the _class__ attribute, which
+**BuilderObject** is the basis of all builders. The widget class allows us to describe our widget's characteristics (If it is a container, whether to accept
+children, etc.). In this case, we only define the _class__ attribute, which
 indicates to the builder the widget class it has to build.
 
-**register_widget** is a function that as its name suggests allows
+**register_widget** is a function that, as its name suggests, allows
 register our widget on pygubu.
 Its definition is as follows:
 
@@ -74,27 +73,26 @@ def register_widget (classname, builder, label = None, tags = None):
 
 **classname**: the unique name of our widget. By convention, we use
 _buildermodule.widgetname_ to define our widget.
-This attribute is one that is saved in the _.ui_ file generated.
-This parameter is very important because pygubu use this to find
-the module that will be responsible for registering the builder class.
+This attribute is saved in the _.ui_ file generated.
+This parameter is critical because pygubu uses this to find
+the module responsible for registering the builder class.
 
 **builder**: the builder class, in our case TimeWidgetBuilder.
 
 **label**: name displayed in the interface of pygubu-designer.
 
 **tags**: are used to position the widget in the container widgets
-of pygubu-designer. In this case we use `('ttk', 'customapp')`, "ttk" to
+of pygubu-designer. In this case, we use `('ttk', 'customapp')`, "ttk" to
 position in the branch "ttk" and "customapp" our sub-branch. If it were a
-widget in which we use only tkinter classes, could be defined as
+widget in which we use only tkinter classes, it could be defined as
 `('Tk', 'customapp')`.
 
-After completing the definition of the module builder, just add it to the
+After completing the definition of the module builder, add it to the
 preferences of pygubu-designer, in **Edit > Settings > Custom Widgets**.
 
 ![incorporatecustomwidget-1](https://user-images.githubusercontent.com/8467919/158877664-27e831d3-59a9-4a7e-b906-c9fee1b1c107.png)
 
-After this, you must restart pygubu-designer so changes can be reflected
-and see the new widget available for creating interfaces.
+After this, you must restart pygubu-designer to see the new widget available for creating interfaces.
 
 ![incorporatecustomwidget-2](https://user-images.githubusercontent.com/8467919/158877693-aca7a70f-9378-4f12-a775-b98e4e94918f.png)
 
@@ -108,3 +106,195 @@ TODO ... ;)
 [customappwidgets.py](examples/customapp/customappwidgets.py)
 [testapp.py](examples/customapp/testapp.py)
 [testapp.ui](examples/customapp/testapp.ui)
+
+# Another Example
+
+## Requirement 1
+
+I want to use the DateEntry widget from [tkcalendar](https:///pypi.org/project/tkcalendar) in pygubu-designer.
+
+### Roadmap
+
+* Identify widget class name: **DateEntry**
+* Define your builder class name: **DateEntryBuilder**
+* Define your builder module name: **tkcalendarwidgets.py**
+* Define unique identifier for widget (common pattern: builder_module_name.widget_name): **tkcalendarwidgets.dateentry**
+
+### Project structure
+
+```
+myapp/
+    tkcalendarwidgets.py
+    main.ui
+    myapp.py
+```
+
+Where tkcalendarwidgets.py has the definition of the builder classes:
+
+```python
+# file: tkcalendarwidgets.py
+
+from tkcalendar import Calendar, DateEntry
+from pygubu import BuilderObject, register_widget
+
+
+class DateEntryBuilder(BuilderObject):
+    class_ = DateEntry
+
+
+register_widget('tkcalendarwidgets.dateentry', DateEntryBuilder,
+                'DateEntry', ('ttk', 'My Tkcalendar widgets'))
+```
+Here I register the builder class with **tkcalendarwidgets.dateentry** where **tkcalendarwidgets** is the python module name and **dateentry** a unique widget name that I chose.
+(Remember, if you change the class name of the builder, you will need to manually modify the XML UI file or create a new one)
+
+Once the tkcalendarwidgets module is done: open pygubu-designer go to Edit > Preferences > Custom Widgets click '+' add button, select tkcalendarwidgets.py module.
+
+![preferences1](https://user-images.githubusercontent.com/8467919/158917640-9e7a3713-7cbe-4553-85f5-ba0b1b5ffcb0.png)
+
+Close and restart pygubu-designer; the new widget will be available in the widget toolbar.
+
+![toolbar1](https://user-images.githubusercontent.com/8467919/158917605-81d88837-33aa-4f2d-91e2-95de889d5660.png)
+
+Now edit and create your main UI file.
+
+Files for this section:
+* [requirements.txt](examples/myapp1/requirements.txt)
+* [tkcalendarwidgets.py](examples/myapp1/tkcalendarwidgets.py)
+* [myapp.py](examples/myapp1/testapp.py)
+* [main.ui](examples/myapp1/main.ui)
+
+
+## Requirement 2
+The DateEntry widget has some options that I want to change, for example:
+
+    DateEntry(top, width=12, background='darkblue',foreground='white', borderwidth=2, year=2010)
+
+### Option 1 - Quick and dirty: try to use code
+
+In code, you can get a reference to the widget and modify its properties.
+
+```python
+# file: myapp.py
+
+# ...
+
+class MyApp:
+    def __init__(self):
+        self.builder = builder = pygubu.Builder()
+        builder.add_resource_path(PROJECT_PATH)
+        builder.add_from_file(PROJECT_UI)
+        self.mainwindow = builder.get_object('mainwindow')
+        builder.connect_callbacks(self)
+        
+        dateentry = builder.get_object('dateentry_1')
+        dateentry.configure(width=12,
+                            background='darkblue',
+                            foreground='white',
+                            borderwidth=2)
+    
+# ...
+```
+
+### Option 2 - The widget uses some standard tk options for configuration
+
+If the widget uses some standard tk options to configure itself, you can define them
+in the Builder class. 
+Documentation for DateEntry says that it supports the following options.
+
+Standar options: **cursor**, **font**, **borderwidth**, **state**, **foreground**, **background**,
+**selectbackground**, **selectforeground**
+
+Specific options: **disabledbackground**, **disabledforeground**
+
+Note: this option name is common to Tk and already defined in pygubu-designer.
+So you can add them to the class definition, and pygubu-designer will display them.
+
+Edit the builder class and add the **OPTIONS_STANDARD** and **OPTIONS_SPECIFIC** properties.
+
+
+```python
+# file: tkcalendarwidgets.py
+
+# ...
+
+class DateEntryBuilder(BuilderObject):
+    class_ = DateEntry
+    
+    OPTIONS_STANDARD = ('cursor', 'font', 'borderwidth', 'state',
+                        'foreground', 'background', 'selectbackground',
+                        'selectforeground')
+    OPTIONS_SPECIFIC =  ('disabledbackground', 'disabledforeground')
+    properties = OPTIONS_STANDARD + OPTIONS_SPECIFIC
+
+# ...
+```
+
+Rerun the designer. Now you can edit the specified properties in the main interface:
+
+![screen1](https://user-images.githubusercontent.com/8467919/158917503-c533b9a3-7c7d-4310-9d39-9e532a8c0ab3.png)
+
+Files for this section:
+* [requirements.txt](examples/myapp2/requirements.txt)
+* [tkcalendarwidgets.py](examples/myapp2/tkcalendarwidgets.py)
+* [myapp.py](examples/myapp2/testapp.py)
+* [main.ui](examples/myapp2/main.ui)
+
+
+### Option 3 - Widget specific options
+
+DateEntry also supports specific options; some of them are year, month, day, headersbackground, headersforeground.
+How to edit them? First, you need to identify the type of property.
+
+Pygubu-designer supports editing the following property editors:
+
+- entry: any text
+- alphanumentry: alphanumeric text
+- commandentry: command editor
+- choice: simple choice selector
+- choice_key: choice selector implemented with pygubu combobox widget.
+- spinbox: spinbox editor
+- text: text area editor
+- checkbutton: check button editor
+- naturalnumber: entry for natural number input
+- integernumber: entry for integer numbers
+- realnumber: entry for real number input
+- geometryentry: Tk geometry
+- colorentry: color editor
+- dimensionentry: Tk dimension editor
+- twodimensionentry: Tk dimension editor (two dimensions)
+- fourdimensionentry: Tk dimension editor (four dimensions)
+- fontentry: 
+- imageentry: 
+- pixelcoordinateentry: 
+- relativeentry:
+- stickyentry: sticky editor
+- tkvarentry: tk variable name editor
+
+So back to our properties. Let us define an editor for them:
+
+year: integernumber
+month: integernumber
+day: integernumber
+headersbackground: colorentry
+headersforeground: colorentry
+
+Note: we are keeping things simple here.
+
+
+```python
+# file: tkcalendarwidgets.py
+
+# ...
+
+class DateEntryBuilder(BuilderObject):
+    class_ = DateEntry
+    
+    OPTIONS_STANDARD = ('cursor', 'font', 'borderwidth', 'state',
+                        'foreground', 'background', 'selectbackground',
+                        'selectforeground')
+    OPTIONS_SPECIFIC =  ('disabledbackground', 'disabledforeground')
+    properties = OPTIONS_STANDARD + OPTIONS_SPECIFIC
+
+# ...
+```
