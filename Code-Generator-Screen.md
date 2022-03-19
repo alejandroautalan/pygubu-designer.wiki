@@ -26,7 +26,7 @@ Pros,
 * No dependency on the pygubu runtime and a *.ui design file.
 
 ### Custom Widget
-It allows you to create compound widgets and will make the required classes to incorporate the widget in the designer palette. **Development is incomplete;** at the moment, you can add your custom widgets to the designer palette, but it is a manual process. The custom widget area will make this process easy.
+It allows you to create compound widgets and will make the required classes to incorporate the widget in the designer palette. **Development is incomplete;** adding your custom widgets to the designer palette is currently a [manual process](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Reuse).
 
 ## Options
 ### Main widget
