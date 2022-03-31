@@ -12,8 +12,50 @@ Many times, your designer and programmer will collaborate to satisfy another req
 
 **myappbase.py**, generated code from pygubu-designer:
 
-`paste code here`
+```python
+#!/usr/bin/python3
+import pathlib
+import pygubu
+
+PROJECT_PATH = pathlib.Path(__file__).parent
+PROJECT_UI = PROJECT_PATH / "myapp.ui"
+
+
+class MyappBase:
+    def __init__(self, master=None):
+        self.builder = builder = pygubu.Builder()
+        builder.add_resource_path(PROJECT_PATH)
+        builder.add_from_file(PROJECT_UI)
+        self.mainwindow = builder.get_object("mainwindow", master)
+        builder.connect_callbacks(self)
+
+    def run(self):
+        self.mainwindow.mainloop()
+
+    def on_action1_clicked(self):
+        pass
+
+
+if __name__ == "__main__":
+    app = MyappBase()
+    app.run()
+
+```
 
 **myapp.py**, custom code from the programmer:
 
-`paste code here`
+```python
+#!/usr/bin/python3
+from myappbase import MyappBase
+
+class Myapp(MyappBase):
+
+    def on_action1_clicked(self):
+        # Write your code here.
+        print('Button action 1 clicked.')
+
+
+if __name__ == "__main__":
+    app = Myapp()
+    app.run()
+```
