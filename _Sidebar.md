@@ -24,6 +24,7 @@
 > * [Path Chooser Input](https://github.com/alejandroautalan/pygubu-designer/wiki/Path-Chooser-Input)
 > * [Delete Window Event](https://github.com/alejandroautalan/pygubu-designer/wiki/Delete-Window-Event)
 > * [Design-Code Iteration](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Code-Iteration)
+> * [Ttk Styles Support](https://github.com/alejandroautalan/pygubu-designer/wiki/Ttk-Styles-Support)
 * [Known Issues](https://github.com/alejandroautalan/pygubu-designer/wiki/Known-Issues)
 * [FAQ](https://github.com/alejandroautalan/pygubu-designer/wiki/FAQ)
 * Communicating:
