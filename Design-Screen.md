@@ -1,8 +1,8 @@
 # Overview
 
 The design interface is composed of the following sections:
-![design-screen](https://user-images.githubusercontent.com/8467919/158415667-4995d28b-2908-463d-a1cf-de6d5319a1a8.png)
-*macOS Catalina screen-shot of pygubu-designer v0.24*
+![Captura de pantalla_2022-04-09_12-37-45-pygubu001](https://user-images.githubusercontent.com/3482471/162582674-5f262738-aca5-4721-92c8-9ed2fa94e539.png)
+*Xubuntu 20.04 screen-shot of pygubu-designer v0.25*
 
 ## Widgets Panel
 
