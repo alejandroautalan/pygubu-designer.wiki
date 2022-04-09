@@ -73,7 +73,7 @@ In design time, you will have the style available for select in labels using the
 
 To include the style definitions in your generated code, make sure you have checked the option **Use ttk style definitions file**.
 
-This will include the code from definitions file in a method called **setup_ttk_styles** that is called from the **__init__** method of the application class.
+This will include the code from definitions file in a method called **setup_ttk_styles** that is called from the **\_\_init\_\_** method of the application class.
 
 ![Captura de pantalla_2022-04-09_17-01-11](https://user-images.githubusercontent.com/3482471/162590023-42589f9a-a053-4da8-b630-ab24fbe71a31.png)
 
