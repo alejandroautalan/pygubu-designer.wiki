@@ -50,11 +50,11 @@ Atop the tree, use the filter to search for a specific widget identifier or clas
 
 ### Moving a widget
 
-Select the item you want to move and use the options from the menu "Edit > Widget Tree."
+Select the item you want to move and use the options from the menu "Edit > Widget Tree." The row and column numbers take precedence when your application runs with the grid layout.
 
 ## Widget Properties Editor
 
-Edits the properties of the currently selected widget in the Widgets Tree.
+Use this to alter the properties of the currently selected widget in the Widgets Tree.
 
 It has three sections:
 
