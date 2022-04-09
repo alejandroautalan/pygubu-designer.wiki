@@ -1,10 +1,7 @@
 # Overview
 A code generator interface example:
-![code-generator-screen](https://user-images.githubusercontent.com/8467919/158440806-d205c642-e0da-4875-9a83-260178642276.png)
-*macOS Catalina screen-shot of pygubu-designer v0.24*
-
-## Object Tree
-Ignore this; it is no longer needed here and will be removed.
+![code-generator-screen](https://user-images.githubusercontent.com/3482471/162582837-09f6920c-e022-43eb-b5b4-48e9fc2131fa.png)
+*Xubuntu 20.04 screen-shot of pygubu-designer v0.25*
 
 ## Code
 Clicking this tab opens this screen.
