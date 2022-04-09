@@ -68,3 +68,12 @@ style.configure('MyBlueLabels.TLabel', foreground='blue')
 In design time, you will have the style available for select in labels using the **style** property.
 
 ![Captura de pantalla_2022-04-09_16-31-43-pygubu004](https://user-images.githubusercontent.com/3482471/162589266-27966ba3-4a73-407e-8829-c551d965812e.png)
+
+## Using the styles in the generated code
+
+To include the style definitions in your generated code, make sure you have checked the option **Use ttk style definitions file**.
+
+This will include the code from definitions file in a method called **setup_ttk_styles** that is called from the **__init__** method of the application class.
+
+![Captura de pantalla_2022-04-09_17-01-11](https://user-images.githubusercontent.com/3482471/162590023-42589f9a-a053-4da8-b630-ab24fbe71a31.png)
+
