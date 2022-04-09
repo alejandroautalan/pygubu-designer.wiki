@@ -51,7 +51,7 @@ style.configure('MySpecialButton.TButton',
 ```
 
 As you see in the example, you must use the **style** object to create ttk style definitions.
-Pygubu Designer will monitor this file and will load the changes automatically.
+Pygubu Designer will monitor this file and load the changes automatically.
 
 ![Captura de pantalla_2022-04-09_16-30-26-pygubu003](https://user-images.githubusercontent.com/3482471/162589252-cdca9212-0518-4962-a9bf-1a86b289515e.png)
 
