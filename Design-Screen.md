@@ -48,6 +48,9 @@ The columns displayed on the tree are the following:
 
 Atop the tree, use the filter to search for a specific widget identifier or class name.
 
+### Moving a widget
+
+Select the item you want to move and use the options from the menu "Edit > Widget Tree."
 
 ## Widget Properties Editor
 
