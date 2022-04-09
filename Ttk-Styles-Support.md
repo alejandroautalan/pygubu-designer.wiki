@@ -15,6 +15,8 @@ To create a new file:
 - Enter the filename to save your styles.
 - Save and close the preferences dialog window.
 
+![Captura de pantalla_2022-04-09_16-33-01-pygubu005](https://user-images.githubusercontent.com/3482471/162589224-c610de72-40bb-4697-83dc-fa981b9ff6d8.png)
+
 ## The style definition file
 
 Open the created file with your favorite editor. This is a regular python file, so use python syntax.
@@ -51,6 +53,8 @@ style.configure('MySpecialButton.TButton',
 As you see in the example, you must use the **style** object to create ttk style definitions.
 Pygubu Designer will monitor this file and will load the changes automatically.
 
+![Captura de pantalla_2022-04-09_16-30-26-pygubu003](https://user-images.githubusercontent.com/3482471/162589252-cdca9212-0518-4962-a9bf-1a86b289515e.png)
+
 ## Style naming
 
 It is recommended that you end your style name with the ttk style class associated to the widget.
@@ -63,4 +67,4 @@ style.configure('MyBlueLabels.TLabel', foreground='blue')
 
 In design time, you will have the style available for select in labels using the **style** property.
 
-If you do not follow this recommendation, the style will not be available for select, and you will need to input the style name manually to use it.
+![Captura de pantalla_2022-04-09_16-31-43-pygubu004](https://user-images.githubusercontent.com/3482471/162589266-27966ba3-4a73-407e-8829-c551d965812e.png)
