@@ -2,11 +2,10 @@
 
 Before a menu can become visible, some py code must be added manually into the app.py file e.g.:
 
-`self.mainmenu =  menu = builder.get_object('Menu_1')      # Menu_1 = std name`
-
-`e=self.set_menu(menu)  `
-
-`e=builder.connect_callbacks(self) `
+```python
+self.mainmenu = builder.get_object('Menu_1')      # Menu_1 = std name
+self.mainwindow.configure(menu=self.mainmenu)
+```
 
 
 To create a menu, you can use the following widgets: Menu, Menuitem.Command, Menuitem.Checkbutton, Menuitem.Radiobutton, Menuitem.Submenu and Menuitem.Separator.
@@ -15,7 +14,7 @@ See the following example:
 
 ![menu_01](https://user-images.githubusercontent.com/8467919/158724836-8fc1230f-cb98-4e2c-8e9d-61faf27bec18.png)
 
-Interface file: [menu.ui](examples/menu.ui)
+Interface file: [menu.ui](https://github.com/alejandroautalan/pygubu-designer/blob/master/examples/toplevel_menu/menu.ui)
 
 ## Adding the menu to the main window
 
@@ -26,9 +25,9 @@ Interface file: [menu.ui](examples/menu.ui)
     from tkinter import messagebox
     import pygubu
   
-    class MyApplication(pygubu.TkApplication):
+    class MyApplication:
   
-        def _create_ui(self):
+        def __init__(self, master=None):
             #1: Create a builder
             self.builder = builder = pygubu.Builder()
   
@@ -36,15 +35,16 @@ Interface file: [menu.ui](examples/menu.ui)
             builder.add_from_file('menu.ui')
   
             #3: Create the widget using self.master as parent
-            self.mainwindow = builder.get_object('mainwindow', self.master)
+            self.mainwindow = builder.get_object('mainwindow', master)
   
             # Set main menu
-            self.mainmenu = menu = builder.get_object('mainmenu', self.master)
-            self.set_menu(menu)
+            self.mainmenu = menu = builder.get_object('mainmenu', self.mainwindow)
+            self.mainwindow.configure(menu=self.mainmenu)
+
+    ...
 
     if __name__ == '__main__':
-        root = tk.Tk()
-        app = MyApplication(root)
+        app = MyApplication()
         app.run()
 ```
 
@@ -65,8 +65,8 @@ Code:
 ```python
 
     ...
-    class MyApplication(pygubu.TkApplication):
-        def _create_ui(self):
+    class MyApplication:
+        def __init__(self, master=None):
             ...
             # Configure callbacks
             builder.connect_callbacks(self)
@@ -90,8 +90,8 @@ Code:
 ```python
 
     ...
-    class MyApplication(pygubu.TkApplication):
-        def _create_ui(self):
+    class MyApplication:
+        def __init__(self, master=None):
             ...
             # Configure callbacks
             builder.connect_callbacks(self)
@@ -101,4 +101,4 @@ Code:
     ...
 ```
 
-Full example code: [menu.py](examples/menu.py)
+Full example code: [menu.py](https://github.com/alejandroautalan/pygubu-designer/tree/master/examples/toplevel_menu)
