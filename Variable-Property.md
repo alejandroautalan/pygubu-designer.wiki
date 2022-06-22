@@ -25,6 +25,6 @@ Add the following line to the generated Python code.
 
 When you pull the slider back and forth with the mouse, it will print different numbers.
 
-Interface file: [controlvariables.ui](../../blob/master/examples/control_variables/controlvariables.ui)
+Interface file: [controlvariables.ui](../blob/master/examples/control_variables/controlvariables.ui)
 
-Full example code: [controlvariables.py](../../blob/master/examples/control_variables/controlvariables.py)
+Full example code: [controlvariables.py](../blob/master/examples/control_variables/controlvariables.py)
