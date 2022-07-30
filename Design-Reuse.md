@@ -156,11 +156,7 @@ Close and restart pygubu-designer; the new widget will be available in the widge
 
 Now edit and create your main UI file.
 
-Files for this section:
-* [requirements.txt](examples/myapp1/requirements.txt)
-* [tkcalendarwidgets.py](examples/myapp1/tkcalendarwidgets.py)
-* [myapp.py](examples/myapp1/testapp.py)
-* [main.ui](examples/myapp1/main.ui)
+Files for this section [here](https://github.com/alejandroautalan/pygubu-designer/tree/master/examples/integration_with_tkcalendar/myapp1).
 
 
 ## Requirement 2
@@ -232,19 +228,20 @@ Rerun the designer. Now you can edit the specified properties in the main interf
 
 ![screen1](https://user-images.githubusercontent.com/8467919/158917503-c533b9a3-7c7d-4310-9d39-9e532a8c0ab3.png)
 
-Files for this section:
-* [requirements.txt](examples/myapp2/requirements.txt)
-* [tkcalendarwidgets.py](examples/myapp2/tkcalendarwidgets.py)
-* [myapp.py](examples/myapp2/testapp.py)
-* [main.ui](examples/myapp2/main.ui)
+Files for this section [here](https://github.com/alejandroautalan/pygubu-designer/tree/master/examples/integration_with_tkcalendar/myapp2).
 
+### Option 3 - Widget custom options
 
-### Option 3 - Widget specific options
+DateEntry also supports custom options; some of them are year, month, day, headersbackground, headersforeground.
+Custom options requires additional configurations, read the next section.
 
-DateEntry also supports specific options; some of them are year, month, day, headersbackground, headersforeground.
+## Requirement 3 - Custom widget options
+
+DateEntry also supports custom options; some of them are year, month, day, headersbackground, headersforeground, date_pattern.
+
 How to edit them? First, you need to identify the type of property.
 
-Pygubu-designer supports editing the following property editors:
+Pygubu-designer supports the following property editors:
 
 - entry: any text
 - alphanumentry: alphanumeric text
@@ -269,16 +266,16 @@ Pygubu-designer supports editing the following property editors:
 - stickyentry: sticky editor
 - tkvarentry: tk variable name editor
 
-So back to our properties. Let us define an editor for them:
+So back to our properties. Let us define an editor for them (Note: we are keeping things simple here):
 
-year: integernumber
-month: integernumber
-day: integernumber
-headersbackground: colorentry
-headersforeground: colorentry
+    year: naturalnumber
+    month: naturalnumber
+    day: naturalnumber
+    headersbackground: colorentry
+    headersforeground: colorentry
+    date_pattern: choice, allowed values: "MM/dd/yy", "MM/dd/yyyy", "dd/MM/yyyy"
 
-Note: we are keeping things simple here.
-
+Now lets define them in code:
 
 ```python
 # file: tkcalendarwidgets.py
@@ -287,12 +284,101 @@ Note: we are keeping things simple here.
 
 class DateEntryBuilder(BuilderObject):
     class_ = DateEntry
+
+    OPTIONS_STANDARD = (
+        "cursor",
+        "font",
+        "borderwidth",
+        "state",
+        "foreground",
+        "background",
+        "selectbackground",
+        "selectforeground",
+    )
+    OPTIONS_SPECIFIC = ("disabledbackground", "disabledforeground")
+    OPTIONS_CUSTOM = (
+        "year",
+        "month",
+        "day",
+        "date_pattern",
+        "headersbackground",
+        "headersforeground",
+    )
+    ro_properties = ("year", "month", "day")
+    properties = OPTIONS_STANDARD + OPTIONS_SPECIFIC + OPTIONS_CUSTOM
+    virtual_events = ("<<DateEntrySelected>>",)
     
-    OPTIONS_STANDARD = ('cursor', 'font', 'borderwidth', 'state',
-                        'foreground', 'background', 'selectbackground',
-                        'selectforeground')
-    OPTIONS_SPECIFIC =  ('disabledbackground', 'disabledforeground')
-    properties = OPTIONS_STANDARD + OPTIONS_SPECIFIC
+    def _process_property_value(self, pname, value):
+        if pname in ("year", "month", "day"):
+            return int(value)
+        return super()._process_property_value(pname, value)
 
 # ...
 ```
+The properties year, month and day are only allowed at construction time, so they are marked as "read only" properties.
+
+```python
+    ro_properties = ("year", "month", "day")
+```
+
+Also they are required to be **int** type so we need to process them before construction:
+
+```python
+    def _process_property_value(self, pname, value):
+        if pname in ("year", "month", "day"):
+            return int(value)
+        return super()._process_property_value(pname, value)
+```
+
+With all this done, now we register the custom properties with the function **register_custom_property**:
+
+```python
+. . .
+
+# Register custom property
+# Params:
+# Builder id
+# Property name
+# Editor name and options. Using a choice here to input only allowed values.
+# Tooltip help
+register_custom_property(
+    _builder_id,
+    "date_pattern",
+    "choice",
+    values=("", "MM/dd/yy", "MM/dd/yyyy", "dd/MM/yyyy"),
+    state="readonly",
+    help="Date pattern",
+)
+register_custom_property(
+    _builder_id,
+    "year",
+    "naturalnumber",
+)
+register_custom_property(
+    _builder_id,
+    "month",
+    "naturalnumber",
+)
+register_custom_property(
+    _builder_id,
+    "day",
+    "naturalnumber",
+)
+register_custom_property(
+    _builder_id,
+    "headersbackground",
+    "colorentry",
+)
+register_custom_property(
+    _builder_id,
+    "headersforeground",
+    "colorentry",
+)
+```
+
+Final result in designer:
+
+![Captura de pantalla_2022-07-30_20-51-16](https://user-images.githubusercontent.com/3482471/182003909-7464e5ce-ddee-4e01-b5f5-3761299da843.png)
+
+
+Files for this section [here](https://github.com/alejandroautalan/pygubu-designer/tree/master/examples/integration_with_tkcalendar/myapp3).
