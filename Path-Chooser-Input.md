@@ -41,8 +41,6 @@ pathchooser.configure(path='/home/my_initial_dir')
 
 ## Simple example
 
-Interface file [pathchooserdemo.ui](examples/pathchooserdemo/pathchooserdemo.ui).
-
-Application code [pathchooserdemo.py](examples/pathchooserdemo/pathchooserdemo.py).
+Example files are [here](https://github.com/alejandroautalan/pygubu-designer/tree/master/examples/pathchooserdemo).
 
 Example on [video](https://youtu.be/U42v5vemgPU)
