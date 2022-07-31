@@ -6,9 +6,9 @@ Finally, you need to call the to ***destroy*** method on the top-level widget in
 
 Example when the root widget of your UI is a Frame:
 
-[demo1.py](examples/windowdeleteevent/demo1.py)
+[demo1.py](https://github.com/alejandroautalan/pygubu-designer/blob/master/examples/windowdeleteevent/demo1.py)
 
-[demo1.ui](examples/windowdeleteevent/demo1.ui)
+[demo1.ui](https://github.com/alejandroautalan/pygubu-designer/blob/master/examples/windowdeleteevent/demo1.ui)
 
 
 ```python
@@ -38,9 +38,9 @@ if __name__ == '__main__':
 
 Example when the root widget of your UI is a Toplevel:
 
-[demo2.py](examples/windowdeleteevent/demo2.py)
+[demo2.py](https://github.com/alejandroautalan/pygubu-designer/blob/master/examples/windowdeleteevent/demo2.py)
 
-[demo2.ui](examples/windowdeleteevent/demo2.ui)
+[demo2.ui](https://github.com/alejandroautalan/pygubu-designer/blob/master/examples/windowdeleteevent/demo2.ui)
 
 ```python
 
