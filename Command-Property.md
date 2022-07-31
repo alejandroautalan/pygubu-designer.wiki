@@ -30,28 +30,29 @@ Set 3° button callback name:
 ![command_003](https://user-images.githubusercontent.com/8467919/158870886-23ee35d5-e6d9-48bc-bb47-6acd8ab0b0ee.png)
 
 
-Interface file: [command_properties.ui](examples/command_properties.ui)
+Example dir: [command_properties](https://github.com/alejandroautalan/pygubu-designer/blob/master/examples/command_properties)
 
-Full example code: [command_properties.py](examples/command_properties.py)
+File: [command_properties.py](https://github.com/alejandroautalan/pygubu-designer/blob/master/examples/command_properties/command_properties.py)
 
 
 ```python
 
     ...
 
-    # define the function callbacks
-    def on_button1_click():
-        messagebox.showinfo('Message', 'You clicked Button 1')
+def on_button1_click():
+    messagebox.showinfo("Message", "You clicked Button 1")
 
-    def on_button2_click():
-        messagebox.showinfo('Message', 'You clicked Button 2')
 
-    def on_button3_click():
-        messagebox.showinfo('Message', 'You clicked Button 3')
+def on_button2_click():
+    messagebox.showinfo("Message", "You clicked Button 2")
 
-    class MyApplication(pygubu.TkApplication):
 
-        def _create_ui(self):
+def on_button3_click():
+    messagebox.showinfo("Message", "You clicked Button 3")
+
+
+class MyApplication:
+    def __init__(self, master=None):
             ...
 
             # Configure callbacks
@@ -68,18 +69,17 @@ Full example code: [command_properties.py](examples/command_properties.py)
 
 ### Example 2: Using object methods
 
-Interface file: [command_properties.ui](examples/command_properties.ui)
+Example dir: [command_properties](https://github.com/alejandroautalan/pygubu-designer/blob/master/examples/command_properties)
 
-Full example code: [command_properties2.py](examples/command_properties2.py)
+File: [command_properties2.py](https://github.com/alejandroautalan/pygubu-designer/blob/master/examples/command_properties/command_properties2.py)
 
 
 ```python
 
     ...
 
-    class MyApplication(pygubu.TkApplication):
-
-        def _create_ui(self):
+class MyApplication:
+    def __init__(self, master=None):
             ...
 
             # Connect method callbacks
