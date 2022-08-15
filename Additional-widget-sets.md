@@ -17,3 +17,5 @@ Or you can install all sets with:
 
 The additional widgets will be located in the Widgets Panel.
 
+![Captura de pantalla_2022-08-15_18-58-07-final2](https://user-images.githubusercontent.com/3482471/184725576-c91173d2-e7ef-4416-8b97-eec7a7c7720b.png)
+
