@@ -25,6 +25,7 @@
 > * [Delete Window Event](https://github.com/alejandroautalan/pygubu-designer/wiki/Delete-Window-Event)
 > * [Design-Code Iteration](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Code-Iteration)
 > * [Ttk Styles Support](https://github.com/alejandroautalan/pygubu-designer/wiki/Ttk-Styles-Support)
+* [Additional widget sets](https://github.com/alejandroautalan/pygubu-designer/wiki/Additional-widget-sets)
 * [Known Issues](https://github.com/alejandroautalan/pygubu-designer/wiki/Known-Issues)
 * [FAQ](https://github.com/alejandroautalan/pygubu-designer/wiki/FAQ)
 * Communicating:
