@@ -1,4 +1,4 @@
-Pygubu v0.24 now supports the usage of the following widget sets:
+Pygubu v0.27 now supports the usage of the following widget sets:
 
 * AwesomeTkinter
 * ttkwidgets
@@ -6,6 +6,8 @@ Pygubu v0.24 now supports the usage of the following widget sets:
 * tkintertable
 * tksheet
 * tkinterweb
+* tkintermapview
+* customtkinter
 
 To install one of them use the following command:
 
