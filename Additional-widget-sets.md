@@ -11,11 +11,11 @@ Pygubu v0.27 now supports the usage of the following widget sets:
 
 To install one of them use the following command:
 
-    pip install pugubu-designer[AwesomeTkinter]
+    pip install pygubu-designer[AwesomeTkinter]
 
 Or you can install all sets with:
 
-    pip install pugubu-designer[all]
+    pip install pygubu-designer[all]
 
 The additional widgets will be located in the Widgets Panel.
 
