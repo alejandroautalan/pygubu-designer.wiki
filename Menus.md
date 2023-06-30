@@ -38,7 +38,7 @@ Interface file: [menu.ui](https://github.com/alejandroautalan/pygubu-designer/bl
             self.mainwindow = builder.get_object('mainwindow', master)
   
             # Set main menu
-            self.mainmenu = menu = builder.get_object('mainmenu', self.mainwindow)
+            self.mainmenu = builder.get_object('mainmenu', self.mainwindow)
             self.mainwindow.configure(menu=self.mainmenu)
 
     ...
