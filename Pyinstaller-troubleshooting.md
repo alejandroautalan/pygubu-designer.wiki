@@ -23,3 +23,6 @@ for ret in collects:
     binaries += ret[1]
     hiddenimports += ret[2]
 ```
+
+
+(Will be updated with more info. just wanted to note it as i'm troubleshooting)
