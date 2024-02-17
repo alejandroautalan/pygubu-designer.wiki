@@ -28,6 +28,8 @@
 * [Additional widget sets](https://github.com/alejandroautalan/pygubu-designer/wiki/Additional-widget-sets)
 * [Known Issues](https://github.com/alejandroautalan/pygubu-designer/wiki/Known-Issues)
 * [FAQ](https://github.com/alejandroautalan/pygubu-designer/wiki/FAQ)
+* Troubleshooting
+> * [Pyinstaller](https://github.com/alejandroautalan/pygubu-designer/wiki/Pyinstaller-troubleshooting)
 * Communicating:
 > * [Getting Help](https://github.com/alejandroautalan/pygubu-designer/wiki/Getting-Help-&-Reporting-Problems)
 > * [Reporting Problems](https://github.com/alejandroautalan/pygubu-designer/wiki/Getting-Help-&-Reporting-Problems)
