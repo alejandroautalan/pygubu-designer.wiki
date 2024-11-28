@@ -35,3 +35,15 @@ If you are using debian 12 or above, pip can't be used without a virtual environ
 ### Removal
 
 `pipx uninstall pygubu-designer`
+
+# Installing from github
+
+If you want to try the latest development version, install from github using the following commands:
+
+    # Create a virtual environment (use your preferred tool here)
+    python3 -m venv test-venv
+    source test-venv/bin/activate
+    # Install development versions
+    pip install git+https://github.com/alejandroautalan/pygubu.git
+    pip install git+https://github.com/alejandroautalan/pygubu-designer.git
+
