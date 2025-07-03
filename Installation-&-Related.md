@@ -57,7 +57,7 @@ Note that an older version may require an older python version also.
 
     pip install pygubu-designer==0.41.2 pygubu==0.38
 
-2024-02-22 version 0.40.2
+2025-02-14 version 0.40.2
 
     pip install pygubu-designer==0.40.2 pygubu==0.36.3
 
