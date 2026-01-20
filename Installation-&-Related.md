@@ -17,6 +17,37 @@ Run the following, should you ever want to remove the program.
 ### What is pip, you say?
 [Pip](https://pypi.org/project/pip/) is the package installer for [Python](https://www.python.org).
 
+### Notes for Windows Users:
+
+If your Python installation directory contains spaces (e.g., `C:\Program Files\Python312`), you may encounter errors. Use one of the following solutions:
+
+1. Use quotation marks when running commands:
+
+```
+
+"C:\Program Files\Python312\Scripts\pygubu-designer.exe"
+```
+
+2. Add Python to your system's PATH:
+- Open **System Properties** > **Environment Variables**.
+- Under **System Variables**, select `Path` > **Edit**.
+- Add the path to your Python installation (e.g., `C:\Program Files\Python312`).
+
+3. Use the short pathname format for directories with spaces:
+
+
+```
+
+C:\PROGRA~1\Python312\Scripts\pygubu-designer.exe
+```
+
+
+# Installation on Arch Linux ([AUR](https://aur.archlinux.org/packages/pygubu-designer))
+
+```
+yay pygubu-designer
+```
+
 
 # Installation with pipx
 

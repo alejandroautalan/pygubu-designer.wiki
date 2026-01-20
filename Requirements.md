@@ -12,6 +12,6 @@
 * a Mouse, Trackpad, or the functional equivalent
 * 1 Megabyte of free storage space on your hard drive (HD), Solid State Drive (SSD), or the functional equivalent
 * 4+ Megabytes of RAM
-* [Python](https://www.python.org) V3.8 or greater
+* [Python](https://www.python.org) v3.9 or greater
 * [pip](https://pypi.org/project/pip/), normally it comes with Python
 * A text editor
