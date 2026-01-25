@@ -1,6 +1,6 @@
 # Overview
 
-Once you save your UI file, the project settings dialog become available. This is because it is necessary to calculate the paths relative to the directory where the *.ui file is stored.
+Once you save your UI file, the project settings dialog becomes available. This is because it is necessary to calculate the paths relative to the directory where the *.ui file is stored.
 
 ## 1 - General
 
