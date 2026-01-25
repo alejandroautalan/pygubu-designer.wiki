@@ -3,8 +3,8 @@
 * [Installation](https://github.com/alejandroautalan/pygubu-designer/wiki/Installation-&-Related)
 * [Launch](https://github.com/alejandroautalan/pygubu-designer/wiki/Launch)
 * Screens:
-> * [Design](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Screen)
-> * [Code](https://github.com/alejandroautalan/pygubu-designer/wiki/Code-Generator-Screen)
+> * [Main Screen](https://github.com/alejandroautalan/pygubu-designer/wiki/Design-Screen)
+> * [Project Settings](https://github.com/alejandroautalan/pygubu-designer/wiki/Project-Settings)
 * Step-by-Step Examples:
 > * [Hello, World!](https://github.com/alejandroautalan/pygubu-designer/wiki/Hello,-World!---Example)
 > * [Imperial-Metric Converter](https://github.com/alejandroautalan/pygubu-designer/wiki/Imperial-Metric-Converter-Example)

@@ -52,7 +52,7 @@ Atop the tree, use the filter to search for a specific widget identifier or clas
 
 Select the item you want to move and use the options from the menu "Edit > Widget Tree." The row and column numbers take precedence when your application runs with the grid layout.
 
-## Properties Panel
+## 3 - Properties Panel
 
 Use this to alter the properties of the currently selected widget in the Project Tree.
 
@@ -65,7 +65,7 @@ It has three sections:
 **Bindings**: if possible, a call back function
 
 
-## Preview Panel
+## 4 - Preview Panel
 
 See a preview of all top-level widgets in the Project Tree.
 
